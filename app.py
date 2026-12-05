@@ -874,6 +874,9 @@ def main():
         "Program ini mencari agregat kasar terbesar yang masih dapat mengalir melewati celah antar tulangan "
         "(SNI 2847:2019 Pasal 26.4.2.1), memverifikasinya terhadap Pasal 25.2.1, lalu menyusun gradasi "
         "idealnya dengan persamaan Fuller. Isi data penampang pada panel kiri."
+        "Berlaku umum untuk berbagai mutu beton karena analisis didasarkan pada geometri penampang dan susunan "
+        "tulangan utama satu lapis (bukan mengikat pada nilai kuat tekan beton f'c tertentu), dengan ukuran "
+        "ayakan mengacu pada SNI 8321:2016."
     )
     with st.expander("Panduan penggunaan program", expanded=False):
         st.markdown(
